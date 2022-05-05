@@ -1,4 +1,4 @@
-Make sure that you have a working R5900 cross compiler, or begin by [[Building an R5900 cross compiler from sources]].
+Make sure that you have a working R5900 cross compiler, or begin by [[Building an R5900 cross compiler from sources|https://github.com/frno7/linux/wiki/Building-an-R5900-cross-compiler-from-sources]].
 
 To be able to build the programs for Playstation 2 Linux, you have to decide for yourself what will be a base for the Linux. If you want to use your Linux only for launching a pare of some specific programs, then in that case after the stage where you have the cross compiler, you can try to compile your program from it's sources like this:
 
