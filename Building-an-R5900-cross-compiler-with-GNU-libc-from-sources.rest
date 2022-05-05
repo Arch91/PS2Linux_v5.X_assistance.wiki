@@ -2,16 +2,7 @@
 
 An R5900 cross compiler can used to compile a [[Linux kernel|https://github.com/frno7/linux/wiki/Building-a-PlayStation-2-Linux-kernel]], [[IOP modules|https://github.com/frno7/linux/wiki/Building-PlayStation-2-IOP-modules]], programs and libraries for the PlayStation 2.
 
-Contents
-
-- [[Prerequisites|https://github.com/Arch91/PS2Linux_v5.X_assistance/wiki/Building-an-R5900-cross-compiler-with-GNU-libc-from-sources#prerequisites]]
-- [[Install the R5900 Linux 5.4 kernel headers|https://github.com/Arch91/PS2Linux_v5.X_assistance/wiki/Building-an-R5900-cross-compiler-with-GNU-libc-from-sources#install-the-r5900-linux-54-kernel-headers]]
-- [[Build and install R5900 Gnu Binutils 2.34|https://github.com/Arch91/PS2Linux_v5.X_assistance/wiki/Building-an-R5900-cross-compiler-with-GNU-libc-from-sources#build-and-install-r5900-gnu-binutils-234]]
-- [[Build and install an R5900 GCC stage 1 compiler|https://github.com/Arch91/PS2Linux_v5.X_assistance/wiki/Building-an-R5900-cross-compiler-with-GNU-libc-from-sources#build-and-install-an-r5900-gcc-stage-1-compiler]]
-- [[Build and install a provisional Gnu glibc 2.13|https://github.com/Arch91/PS2Linux_v5.X_assistance/wiki/Building-an-R5900-cross-compiler-with-GNU-libc-from-sources#build-and-install-a-provisional-gnu-glibc-213]]
-- [[Build and install an R5900 GCC stage 2 compiler|https://github.com/Arch91/PS2Linux_v5.X_assistance/wiki/Building-an-R5900-cross-compiler-with-GNU-libc-from-sources#build-and-install-an-r5900-gcc-stage-2-compiler]]
-- [[Build and install Gnu glibc 2.30|https://github.com/Arch91/PS2Linux_v5.X_assistance/wiki/Building-an-R5900-cross-compiler-with-GNU-libc-from-sources#build-and-install-gnu-glibc-230]]
-- [[Build and install the final R5900 GCC stage 3 compiler|https://github.com/Arch91/PS2Linux_v5.X_assistance/wiki/Building-an-R5900-cross-compiler-with-GNU-libc-from-sources#build-and-install-the-final-r5900-gcc-stage-3-compiler]]
+.. contents::
 
 Prerequisites
 =============
