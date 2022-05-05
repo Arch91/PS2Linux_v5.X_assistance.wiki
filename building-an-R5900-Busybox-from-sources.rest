@@ -9,4 +9,4 @@ followed by ``make``
 
 According to this configure file, everything will be installed to the folder named ``_install``, so type ``make install``
 
-After that you should see that the folder ``_install`` appeared in the busybox-1.28.0 folder. This will be further used in [[Building a PlayStation 2 Linux INITRAMFS root filesystem]]
+After that you should see that the folder ``_install`` appeared in the busybox-1.28.0 folder. This will be further used in [[Building a PlayStation 2 Linux INITRAMFS root filesystem|https://github.com/frno7/linux/wiki/Building-a-PlayStation-2-Linux-INITRAMFS-root-filesystem]]
