@@ -2,8 +2,8 @@ Make sure that you have a working R5900 cross compiler, or begin by [[Installing
 
 To be able to build the programs for Playstation 2 Linux, you have to decide for yourself what will be a base for the Linux. If you want to use your Linux only for launching a pare of some specific programs, then in that case after the stage where you have the cross compiler, you can try to compile your program from it's sources like this:
 
+`export PATH=/usr/local/ps2/bin:$PATH` (that should be done only once per your terminal session; paths presented here are correct for the cross compiler built using the [[Building an R5900 cross compiler with GNU libc from sources]] guide.)
 ```
-export PATH=/usr/local/ps2/bin:$PATH (that should be done only once per your terminal session; paths presented here are correct for the cross compiler built using the [[Building an R5900 cross compiler with GNU libc from sources]] guide.)
 ./configure --prefix=/usr/local/ps2/mipsr5900el-unknown-linux-gnu --host=mipsr5900el-unknown-linux-gnu
 make
 make DESTDIR=/path/to/test/directory install
