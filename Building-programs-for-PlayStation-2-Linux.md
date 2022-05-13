@@ -1,9 +1,9 @@
-Make sure that you have a working R5900 cross compiler, or begin by [[Building an R5900 cross compiler from sources|https://github.com/frno7/linux/wiki/Building-an-R5900-cross-compiler-from-sources]].
+Make sure that you have a working R5900 cross compiler, or begin by [[Installing an R5900 cross compiler|https://github.com/frno7/linux/wiki/Installing-an-R5900-cross-compiler]].
 
 To be able to build the programs for Playstation 2 Linux, you have to decide for yourself what will be a base for the Linux. If you want to use your Linux only for launching a pare of some specific programs, then in that case after the stage where you have the cross compiler, you can try to compile your program from it's sources like this:
 
 ```
-export PATH=/usr/local/ps2/bin:$PATH (that should be done only once per your terminal session; paths presented here are correct for the cross compiler built using the [[Building an R5900 cross compiler from sources]] guide.)
+export PATH=/usr/local/ps2/bin:$PATH (that should be done only once per your terminal session; paths presented here are correct for the cross compiler built using the [[Building an R5900 cross compiler with GNU libc from sources]] guide.)
 ./configure --prefix=/usr/local/ps2/mipsr5900el-unknown-linux-gnu --host=mipsr5900el-unknown-linux-gnu
 make
 make DESTDIR=/path/to/test/directory install
@@ -17,7 +17,7 @@ make CC="mipsr5900el-unknown-linux-gnu-gcc -static -static-libgcc" CXX="mipsr590
 ```
 then install it or just copy the static binary file of your program to the place where it will be launched from on your console device. You may prefer that place as the USB flash stick. In that case you may copy that file to the FAT32 partition of your USB flash stick, but for the better compatibility it is recommended to use EXT partition type such as ext2, ext3 or ext4.
 
-To finally test it, you need to launch your kernel so eventually you can enter some commands. You already handled that part of initrd preparing, right? - if not, read the [[Building a PlayStation 2 Linux INITRAMFS root filesystem|https://github.com/frno7/linux/wiki/Building-a-PlayStation-2-Linux-INITRAMFS-root-filesystem]] guide. Once you loaded to the moment where you can enter the commands, mount the partition of your USB flash stick and launch your program from there. It might be to mount the partition, to have it's file system type support, the appropriate module must be activated first. How to mount the partition... the guide about that should be searched somewhere not here...
+To finally test it, you need to launch your kernel so eventually you can enter some commands. You already handled that part of initrd preparing, right? - if not, read the [[Installing a PlayStation 2 Linux initramfs root filesystem|https://github.com/frno7/linux/wiki/Installing-a-PlayStation-2-Linux-initramfs-root-filesystem]] guide. Once you loaded to the moment where you can enter the commands, mount the partition of your USB flash stick and launch your program from there. It might be to mount the partition, to have it's file system type support, the appropriate module must be activated first. How to mount the partition... the guide about that should be searched somewhere not here...
 
 --------------------------------------------------------------------
 
